@@ -30,4 +30,8 @@ For much of 2024 I spent all my time building and maintaining the thirdweb SDK, 
 
 ## January 2025 - August 2025
 ### [thirdweb Payments](https://thirdweb.com/payments)
-Lately I'm the lead developer on thirdweb Payments, an any-chain any-token cross-chain payment facilitator. Try it out [here](https://playground.thirdweb.com/payments/ui-components).
+I was the lead developer on thirdweb Payments, an any-chain any-token cross-chain payment facilitator. Try it out [here](https://playground.thirdweb.com/payments/ui-components).
+
+## May 2026
+### [OpenIndex](https://github.com/0xSplits/openindex)
+OpenIndex is a lightweight, type-safe EVM indexer built on viem. It turns a viem PublicClient into a live event indexer: you describe the events you care about with an ABI, write a handler, and OpenIndex watches new blocks and dispatches matching logs to your handler in real time.
